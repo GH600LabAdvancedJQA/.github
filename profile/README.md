@@ -1,2 +1,2 @@
 # Contoso Engineering
-Laboratorio público con datos ficticios.
+Laboratorio público con datos ficticios para el curso.
